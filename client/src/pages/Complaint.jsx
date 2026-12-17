@@ -1,3 +1,4 @@
+import API_URL from "../api";
 import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 
@@ -169,7 +170,7 @@ function Complaint() {
 
 
             const response = await fetch(
-                "http://localhost:5000/api/complaints/submit",
+                 `${API_URL}/api/complaints/submit`,
                 {
                     method: "POST",
 
