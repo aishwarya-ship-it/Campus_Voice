@@ -1,3 +1,4 @@
+import API_URL from "../api";
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 
@@ -51,7 +52,7 @@ function StudentLogin() {
             // =================================================
 
             const response = await fetch(
-                "http://localhost:5000/api/student/login",
+                `${API_URL}/api/student/login`,
                 {
                     method: "POST",
 
